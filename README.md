@@ -14,7 +14,4 @@
 
 - Models
   - Urban Planning Agents
-- Datasets
-- Benchmarks
-- Code
-- Pre-trained Systems
+
