@@ -28,6 +28,7 @@ A curated list of top-conference and top-journal papers on **Urban Planning × A
 | Abbreviation | Title | Publication | Paper | Code |
 | :---: | --- | :---: | :---: | :---: |
 | MobileCity | MobileCity: An Efficient Framework for Large-Scale Urban Behavior Simulation | EACL 2026 (Industry Track) | [Paper](https://aclanthology.org/2026.eacl-industry.21/) / [arXiv](https://arxiv.org/abs/2504.16946) | [GitHub](https://github.com/Tony-Yip/MobileCity) |
+| CityReal | CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents | arXiv 2026 | [arXiv](https://arxiv.org/abs/2608.16897) | - |
 | - | Bridging urban theory and artificial intelligence: a multi-agent recommendation system for sustainable city development | npj Urban Sustainability 2026 | [Paper](https://www.nature.com/articles/s42949-026-00377-2) | [Demo](https://frp-try.com:63105/) |
 | - | A large language model-based chatbot system framework for urban planners | Expert Systems with Applications 2026 | [Paper](https://www.sciencedirect.com/science/article/pii/S0957417425039223) | [GitHub](https://github.com/zhoux121/School_of_cities_AI) |
 
